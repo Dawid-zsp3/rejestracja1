@@ -1,0 +1,70 @@
+﻿<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="rejestracja1.MainPage"
+             BackgroundColor="White">
+    <ScrollView>
+        <VerticalStackLayout Padding="30" Spacing="20" HorizontalOptions="Center" VerticalOptions="Center">
+
+            <Label Text="Zaloguj się"
+                   FontSize="28"
+                   HorizontalOptions="Center"
+                   TextColor="Black"/>
+
+            <Entry x:Name="EmailEntry"
+                   Placeholder="Adres e-mail"
+                   Keyboard="Email"
+                   TextColor="Black"
+                   PlaceholderColor="Gray"/>
+            <Entry x:Name="PasswordEntry"
+                   Placeholder="Hasło"
+                   IsPassword="True"
+                   TextColor="Black"
+                   PlaceholderColor="Gray"/>
+
+            <Button Text="Zaloguj się"
+                    x:Name="LoginButton"
+                    BackgroundColor="#008080"
+                    TextColor="White"
+                    Clicked="OnLoginClicked"
+                    HorizontalOptions="Center"
+                    WidthRequest="200"/>
+
+            <Label Text="Nie pamiętasz hasła?"
+                   TextColor="black"
+                   FontSize="14"
+                   HorizontalOptions="Center"/>
+
+            <HorizontalStackLayout HorizontalOptions="Center" Spacing="15">
+                <Image Source="google.png" WidthRequest="40" HeightRequest="40"/>
+                <Image Source="facebook.png" WidthRequest="40" HeightRequest="40"/>
+                <Image Source="apple.png" WidthRequest="40" HeightRequest="40"/>
+            </HorizontalStackLayout>
+
+            <Label Text="Załóż nowe konto"
+                   TextColor="LightBlue"
+                   FontSize="14"
+                   HorizontalOptions="Center"/>
+            
+                <Image
+                  Source="facebok.png"
+                    WidthRequest="40"
+                      HeightRequest="40"
+                        HorizontalOptions="Center"
+                  />
+                 <Image
+                   Source="apple.png"
+                     WidthRequest="40"
+                       HeightRequest="40"
+                        HorizontalOptions="Center"
+                   />
+                  <Image
+                     Source="google.png"
+                       WidthRequest="40"
+                          HeightRequest="40"
+                            HorizontalOptions="Center"
+                   />
+           
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
+ 
